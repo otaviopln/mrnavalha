@@ -1,0 +1,6 @@
+{
+  "name": "Barbearia Mr. Navalha",
+  "description": "Barbearia por assinatura e atendimento com hora marcada nos Bancários, João Pessoa - PB. Assine o Clube do Mister ou agende seu horário online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
